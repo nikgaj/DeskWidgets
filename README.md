@@ -51,3 +51,7 @@ macOS refuses App Groups to apps without a team, which is why Local uses a plain
 ## Data
 
 Weather, air quality and city search: [Open-Meteo](https://open-meteo.com/) (CC BY 4.0, free for non-commercial use). Exchange rates: European Central Bank through [frankfurter.dev](https://frankfurter.dev/). Neither needs a key. They receive the coordinates of your chosen city and your currency codes. Sun times and moon phases are computed on the Mac. When offline, widgets show the last saved data with its time. Data that is too old (weather after 36 hours, air quality after 12, rates after 7 days) is not shown.
+
+## License
+
+Free and open source under the [MIT License](LICENSE). The data services above have their own terms: the free Open-Meteo API is for non-commercial use only.
